@@ -10,4 +10,4 @@ Any opinions, news, research, analyses, prices, or other information offered is 
 1) Related models: https://ai4finance.org/
 2) Finnhub github: https://github.com/Finnhub-Stock-API/finnhub-python
 3) Creating Indicators library: https://pypi.org/project/stock-indicators/
-4) https://finnhub.io/
+4) Financial stocks info: https://finnhub.io/ , https://finance.yahoo.com/
