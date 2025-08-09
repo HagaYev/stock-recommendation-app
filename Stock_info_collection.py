@@ -5,7 +5,7 @@
 ---
 
 
-
+"""
 This session present nseveral ways to import companies information:
 
 
@@ -13,7 +13,7 @@ This session present nseveral ways to import companies information:
 2.   Finnhub- news and other information
 3.   SEC API- companies filings
 
-
+"""
 
 
 
@@ -22,11 +22,11 @@ This session present nseveral ways to import companies information:
 ---
 
 
-
+"""
 **DataType 1:  yfinance API for Stocks prices**
 
 Required libraries
-
+"""
 import yfinance as yf
 from datetime import datetime, timedelta
 import pandas as pd
@@ -48,9 +48,9 @@ def get_stock_prices(symbol, start_date, end_date):
     else:
         data = yf.download(symbol, start_date, end_date)
         return data
-
+"""
 Example: function call
-
+"""
 ticker = "AAPL"
 
 data = get_stock_prices(ticker, "2025-05-07", "2025-06-07")
@@ -61,14 +61,17 @@ print(data[["Open", "High", "Low", "Close", "Volume"]])
 ---
 
 
-
+"""
 **DataType 2: Company information from yfinance**
-
+"""
+"""
 Required libraries
-
+"""
 import yfinance as yf
 
+"""
 Importing company information
+"""
 
 ticker = "AAPL"
 
@@ -98,10 +101,12 @@ for field in general_fields:
 ---
 
 
-
+"""
 **DataType 3: Company news and information from finnhub**
-
+"""
+"""
 Required libraries
+"""
 
 import requests
 from datetime import datetime, timedelta
@@ -144,15 +149,18 @@ else:
 ---
 
 
-
+"""
 **DataType 4: Company reports info**
-
+"""
+"""
 Required libraries
-
+"""
 import yfinance as yf
 import pandas as pd
 
+"""
 Desired labeles 
+"""
 
 ticker = yf.Ticker("TSLA")
 
@@ -199,23 +207,25 @@ print(quarterly_table)
 ---
 
 
-
+"""
 **DataType 5: Company reports info from SEC**
-
+"""
 
 
 ---
 
 
-
+"""
 API sources
 
 https://www.youtube.com/watch?v=Wr1NoM3JkTo
 
 https://github.com/AdamGetbags/secAPI/blob/main/secFilingScraper.py#L18
+"""
 
+"""
 Required libraries
-
+"""
 import requests
 import pandas as pd
 
@@ -227,7 +237,9 @@ companyTickers = requests.get(
     headers=headers
     )
 
+"""
 Companies dictionery
+"""
 
 print(companyTickers.json().keys())
 
@@ -244,7 +256,9 @@ print(directCik)
 companyData = pd.DataFrame.from_dict(companyTickers.json(), orient='index')
 print(companyData)
 
+"""
 Add leading zeros to CIK
+"""
 
 companyData['cik_str'] = companyData['cik_str'].astype(str).str.zfill(10)
 
@@ -256,7 +270,9 @@ filingMetadata = requests.get(
     headers=headers
     )
 
+"""
 Data dictionary exploration
+"""
 
 # review json 
 print(filingMetadata.json().keys())
@@ -341,7 +357,10 @@ companyFacts.json()['facts']['us-gaap']['AccountsPayable']
 companyFacts.json()['facts']['us-gaap']['Revenues']
 companyFacts.json()['facts']['us-gaap']['Assets']
 
+
+"""
 Example of plotting filling data
+"""
 
 # review data
 companyConcept.json().keys()
