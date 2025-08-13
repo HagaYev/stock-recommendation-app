@@ -1,5 +1,5 @@
 # Stock recommendation app
-In this repository we developing stock analysis, recommendations, searching and event and mutch more..
+In this repository we developing stock analysis, recommendations, searching and event and much more..
 
 # Disclaimer
 All investments involve risk, and the past performance of a security, industry, sector, market, financial product, trading strategy, or individual’s trading does not guarantee future results or returns. Investors are fully responsible for any investment decisions they make. Such decisions should be based solely on an evaluation of their financial circumstances, investment objectives, risk tolerance, and liquidity needs.
