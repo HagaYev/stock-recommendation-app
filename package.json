@@ -1,0 +1,226 @@
+
+"""This file contains example of user investment portfolios.
+"""Each user has a name, age, and a list of stock holdings with ticker symbols and position sizes.
+
+[
+  {
+    "name": "Hagay",
+    "age": 30,
+    "portfolio": [
+      {"Ticker": "NVDA", "Position size": 86869},
+      {"Ticker": "GOOGL", "Position size": 76495},
+      {"Ticker": "ABBV", "Position size": 40000},
+      {"Ticker": "AAPL", "Position size": 25000},
+      {"Ticker": "ATVI", "Position size": 18000}
+    ]
+  },
+  {
+    "name": "Noam",
+    "age": 28,
+    "portfolio": [
+      {"Ticker": "MSFT", "Position size": 30000},
+      {"Ticker": "AMZN", "Position size": 20000},
+      {"Ticker": "ALB", "Position size": 15000},
+      {"Ticker": "NFLX", "Position size": 12000},
+      {"Ticker": "BF.B", "Position size": 10000}
+    ]
+  },
+  {
+    "name": "Yossi",
+    "age": 35,
+    "portfolio": [
+      {"Ticker": "IBM", "Position size": 25000},
+      {"Ticker": "ADBE", "Position size": 18000},
+      {"Ticker": "NVDA", "Position size": 22000},
+      {"Ticker": "APD", "Position size": 15000},
+      {"Ticker": "GOOGL", "Position size": 30000}
+    ]
+  },
+  {
+    "name": "Maya",
+    "age": 32,
+    "portfolio": [
+      {"Ticker": "TSLA", "Position size": 22000},
+      {"Ticker": "AMZN", "Position size": 18000},
+      {"Ticker": "CSCO", "Position size": 20000},
+      {"Ticker": "NVDA", "Position size": 16000},
+      {"Ticker": "GOOGL", "Position size": 25000}
+    ]
+  },
+  {
+    "name": "Dana",
+    "age": 29,
+    "portfolio": [
+      {"Ticker": "AAPL", "Position size": 20000},
+      {"Ticker": "FB", "Position size": 15000},
+      {"Ticker": "AMZN", "Position size": 25000},
+      {"Ticker": "ADP", "Position size": 10000},
+      {"Ticker": "MO", "Position size": 18000}
+    ]
+  },
+  {
+    "name": "Oren",
+    "age": 40,
+    "portfolio": [
+      {"Ticker": "NVDA", "Position size": 30000},
+      {"Ticker": "MSFT", "Position size": 25000},
+      {"Ticker": "GOOG", "Position size": 20000},
+      {"Ticker": "AMD", "Position size": 15000},
+      {"Ticker": "AES", "Position size": 18000}
+    ]
+  },
+  {
+    "name": "Ella",
+    "age": 27,
+    "portfolio": [
+      {"Ticker": "TSLA", "Position size": 12000},
+      {"Ticker": "GOOGL", "Position size": 15000},
+      {"Ticker": "MSFT", "Position size": 18000},
+      {"Ticker": "AMZN", "Position size": 20000},
+      {"Ticker": "BA", "Position size": 10000}
+    ]
+  },
+  {
+    "name": "Itay",
+    "age": 33,
+    "portfolio": [
+      {"Ticker": "AAPL", "Position size": 22000},
+      {"Ticker": "FB", "Position size": 18000},
+      {"Ticker": "NVDA", "Position size": 25000},
+      {"Ticker": "AMD", "Position size": 15000},
+      {"Ticker": "APTV", "Position size": 12000}
+    ]
+  },
+  {
+    "name": "Leah",
+    "age": 31,
+    "portfolio": [
+      {"Ticker": "AMZN", "Position size": 20000},
+      {"Ticker": "MSFT", "Position size": 25000},
+      {"Ticker": "GOOG", "Position size": 18000},
+      {"Ticker": "AAPL", "Position size": 15000},
+      {"Ticker": "CDNS", "Position size": 10000}
+    ]
+  },
+  {
+    "name": "Daniel",
+    "age": 36,
+    "portfolio": [
+      {"Ticker": "TSLA", "Position size": 28000},
+      {"Ticker": "AMD", "Position size": 22000},
+      {"Ticker": "GOOGL", "Position size": 25000},
+      {"Ticker": "MSFT", "Position size": 18000},
+      {"Ticker": "CINF", "Position size": 12000}
+    ]
+  },
+  {
+    "name": "Roni",
+    "age": 29,
+    "portfolio": [
+      {"Ticker": "AAPL", "Position size": 20000},
+      {"Ticker": "FB", "Position size": 15000},
+      {"Ticker": "GOOGL", "Position size": 25000},
+      {"Ticker": "TSLA", "Position size": 18000},
+      {"Ticker": "XOM", "Position size": 12000}
+    ]
+  },
+  {
+    "name": "Eli",
+    "age": 34,
+    "portfolio": [
+      {"Ticker": "AMZN", "Position size": 20000},
+      {"Ticker": "MSFT", "Position size": 25000},
+      {"Ticker": "GOOG", "Position size": 18000},
+      {"Ticker": "AAPL", "Position size": 15000},
+      {"Ticker": "COST", "Position size": 10000}
+    ]
+  },
+  {
+    "name": "Tamar",
+    "age": 28,
+    "portfolio": [
+      {"Ticker": "NVDA", "Position size": 22000},
+      {"Ticker": "TSLA", "Position size": 20000},
+      {"Ticker": "AMZN", "Position size": 25000},
+      {"Ticker": "MSFT", "Position size": 18000},
+      {"Ticker": "EXC", "Position size": 10000}
+    ]
+  },
+  {
+    "name": "Amit",
+    "age": 32,
+    "portfolio": [
+      {"Ticker": "GOOGL", "Position size": 25000},
+      {"Ticker": "AAPL", "Position size": 20000},
+      {"Ticker": "NVDA", "Position size": 22000},
+      {"Ticker": "AMD", "Position size": 18000},
+      {"Ticker": "FRT", "Position size": 12000}
+    ]
+  },
+  {
+    "name": "Shira",
+    "age": 31,
+    "portfolio": [
+      {"Ticker": "MSFT", "Position size": 25000},
+      {"Ticker": "GOOG", "Position size": 20000},
+      {"Ticker": "TSLA", "Position size": 18000},
+      {"Ticker": "AAPL", "Position size": 15000},
+      {"Ticker": "CVS", "Position size": 10000}
+    ]
+  },
+  {
+    "name": "Gal",
+    "age": 30,
+    "portfolio": [
+      {"Ticker": "AMZN", "Position size": 22000},
+      {"Ticker": "NVDA", "Position size": 20000},
+      {"Ticker": "GOOGL", "Position size": 25000},
+      {"Ticker": "MSFT", "Position size": 18000},
+      {"Ticker": "CME", "Position size": 12000}
+    ]
+  },
+  {
+    "name": "Rivka",
+    "age": 27,
+    "portfolio": [
+      {"Ticker": "AAPL", "Position size": 20000},
+      {"Ticker": "FB", "Position size": 15000},
+      {"Ticker": "TSLA", "Position size": 22000},
+      {"Ticker": "NVDA", "Position size": 18000},
+      {"Ticker": "CDW", "Position size": 12000}
+    ]
+  },
+  {
+    "name": "Yonatan",
+    "age": 33,
+    "portfolio": [
+      {"Ticker": "GOOG", "Position size": 25000},
+      {"Ticker": "AMZN", "Position size": 20000},
+      {"Ticker": "AAPL", "Position size": 18000},
+      {"Ticker": "MSFT", "Position size": 22000},
+      {"Ticker": "BBY", "Position size": 10000}
+    ]
+  },
+  {
+    "name": "Michal",
+    "age": 29,
+    "portfolio": [
+      {"Ticker": "NVDA", "Position size": 22000},
+      {"Ticker": "TSLA", "Position size": 20000},
+      {"Ticker": "GOOGL", "Position size": 25000},
+      {"Ticker": "AMZN", "Position size": 18000},
+      {"Ticker": "AVGO", "Position size": 12000}
+    ]
+  },
+  {
+    "name": "Erez",
+    "age": 35,
+    "portfolio": [
+      {"Ticker": "AAPL", "Position size": 20000},
+      {"Ticker": "MSFT", "Position size": 25000},
+      {"Ticker": "NVDA", "Position size": 22000},
+      {"Ticker": "AMD", "Position size": 18000},
+      {"Ticker": "ADI", "Position size": 12000}
+    ]
+  }
+]
